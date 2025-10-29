@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+terraform.tfvars.local
+
+# Helm / Kubernetes
+*.lock
+*.tmp
+
+# Secrets (never commit!)
+*.key
+*.pem
+*.env
+
+# Logs and temporary files
+*.log
+*.bak
+*.swp
